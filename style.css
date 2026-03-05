@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: sans-serif;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+main .container {
+    max-width: 1100px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.bg_blue {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(rgba(0, 255, 234, 0.178),rgba(0, 255, 234, 0));
+    justify-self: center;
+    z-index: -1;
+}
+
+.Navbar {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2.5%;
+    
+}
+
+.Navbar .Logo {
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.Navbar ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 40px;
+}
+
+ul li a {
+    color: black;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+li a:hover {
+    color: green;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+}
+
+main .HeroSection {
+    min-height: 80vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+}
+
+.HeroSection .herotext ,.HeroSection .heroimg {
+    flex: 1 1 50%;
+}
+
+.HeroSection .herotext {
+    text-align: center;
+    margin: auto;
+    max-width: 100%;
+}
+
+.herotext h1{
+    font-size: 4rem;
+    transition: .3s ease;
+}
+
+.herotext p {
+    margin: 20px;
+    color: rgba(0,0,0,0.8);
+}
+
+.herotext button {
+    width: 110px;
+    height: 50px;
+    color: #fff;
+    background: black;
+    border: none;
+    font-weight: 600;
+    justify-self: center;
+    margin: 20px;
+    transition: .3s ease;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+button:active {
+    scale: .8;
+    background: rgb(6, 24, 0);
+}
+
+.HeroSection .heroimg {
+    margin: auto;
+    max-width: 80%;
+}
+
+.HeroSection img {
+    width: 100%;
+    height: auto;
+    margin: auto;
+}
+
+main .AboutSection h2 {
+    font-size: 2.5rem;
+    margin: 200px 0  20px 0;
+}
+
+.AboutSection p {
+    color: rgba(0,0,0,.8);
+}
+
+.SimpleFeatureSection {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.SimpleFeatureSection .sim-img, .sim-text {
+    flex: 1 1 500px;
+}
+
+.SimpleFeatureSection .sim-img {
+    height: auto;
+    display: flex;
+    justify-content: right;
+    margin: auto;
+}
+
+.sim-img .profile{
+    width: 100%;
+    height: auto;
+}
+
+.SimpleFeatureSection .sim-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: auto;
+}
+
+
+.SimpleFeatureSection .sim-text .feature {
+    display: flex;
+    margin: 20px;
+}
+
+.sim-text .feature img  {
+    width: 50px;
+    height: 50px;
+}
+
+.feature .Cleancode {
+    background: rgba(0, 132, 255, 0.712);
+}
+
+.feature .Responsive {
+    background: rgb(25, 190, 25);
+}
+
+.feature .UI {
+    background: rgb(233, 116, 21);
+}
+
+.feature .wp {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+
+.wp p {
+    margin-top: 1%;
+    color: rgba(0,0,0,0.8);
+}
+
+footer {
+    margin-top: 100px;
+    align-self: center;
+}
+
+
